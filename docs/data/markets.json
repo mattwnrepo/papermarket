@@ -1,994 +1,180 @@
 {
   "markets": [
     {
-      "id": "7452089",
-      "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
-      "category": "General",
-      "endDate": "2026-11-29T21:20:00Z",
-      "yesPrice": 0.715,
-      "outcomes": [
-        {
-          "id": "7452089-0",
-          "title": "Team Liquid",
-          "price": 0.715
-        },
-        {
-          "id": "7452089-1",
-          "title": "Team Yandex",
-          "price": 0.285
-        }
-      ],
-      "volume": 2892260.124680001,
-      "liquidity": 266176.8116,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6902905",
-      "question": "Ravens vs. Texans",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.465,
-      "outcomes": [
-        {
-          "id": "6902905-0",
-          "title": "Ravens",
-          "price": 0.465
-        },
-        {
-          "id": "6902905-1",
-          "title": "Texans",
-          "price": 0.535
-        }
-      ],
-      "volume": 833193.973575,
-      "liquidity": 401096.46,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "2695678",
-      "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
-      "category": "General",
-      "endDate": "2026-11-30T04:59:00Z",
-      "yesPrice": 0.0945,
-      "outcomes": [
-        {
-          "id": "2695678-0",
-          "title": "Yes",
-          "price": 0.0945
-        },
-        {
-          "id": "2695678-1",
-          "title": "No",
-          "price": 0.9055
-        }
-      ],
-      "volume": 3140448.1122520007,
-      "liquidity": 221200.51701,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "7236759",
-      "question": "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen: O/U 3.5",
-      "category": "General",
-      "endDate": "2026-11-29T18:30:00Z",
-      "yesPrice": 0.405,
-      "outcomes": [
-        {
-          "id": "7236759-0",
-          "title": "Over",
-          "price": 0.405
-        },
-        {
-          "id": "7236759-1",
-          "title": "Under",
-          "price": 0.595
-        }
-      ],
-      "volume": 609527.2409089999,
-      "liquidity": 40587.1495,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "2695686",
-      "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
-      "category": "General",
-      "endDate": "2026-11-30T04:59:00Z",
-      "yesPrice": 0.905,
-      "outcomes": [
-        {
-          "id": "2695686-0",
-          "title": "Yes",
-          "price": 0.905
-        },
-        {
-          "id": "2695686-1",
-          "title": "No",
-          "price": 0.095
-        }
-      ],
-      "volume": 2289510.561387,
-      "liquidity": 90285.6808,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "5336561",
-      "question": "Will PP win the most seats in the 2026 Spanish general election?",
-      "category": "General",
-      "endDate": "2026-11-30T04:59:00Z",
-      "yesPrice": 0.87,
-      "outcomes": [
-        {
-          "id": "5336561-0",
-          "title": "Yes",
-          "price": 0.87
-        },
-        {
-          "id": "5336561-1",
-          "title": "No",
-          "price": 0.13
-        }
-      ],
-      "volume": 1305509.666769,
-      "liquidity": 29776.7379,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6902913",
-      "question": "Giants vs. Colts",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.835,
-      "outcomes": [
-        {
-          "id": "6902913-0",
-          "title": "Giants",
-          "price": 0.835
-        },
-        {
-          "id": "6902913-1",
-          "title": "Colts",
-          "price": 0.165
-        }
-      ],
-      "volume": 534759.1075820001,
-      "liquidity": 122519.8781,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6902924",
-      "question": "Titans vs. Jaguars",
-      "category": "General",
-      "endDate": "2026-11-29T21:05:00Z",
-      "yesPrice": 0.0325,
-      "outcomes": [
-        {
-          "id": "6902924-0",
-          "title": "Titans",
-          "price": 0.0325
-        },
-        {
-          "id": "6902924-1",
-          "title": "Jaguars",
-          "price": 0.9675
-        }
-      ],
-      "volume": 473548.6766990002,
-      "liquidity": 439761.81217,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6902914",
-      "question": "Jets vs. Dolphins",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.775,
-      "outcomes": [
-        {
-          "id": "6902914-0",
-          "title": "Jets",
-          "price": 0.775
-        },
-        {
-          "id": "6902914-1",
-          "title": "Dolphins",
-          "price": 0.225
-        }
-      ],
-      "volume": 390535.0800560001,
-      "liquidity": 338810.684,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6937669",
-      "question": "Spread: Vikings (-6.5)",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.645,
-      "outcomes": [
-        {
-          "id": "6937669-0",
-          "title": "Vikings",
-          "price": 0.645
-        },
-        {
-          "id": "6937669-1",
-          "title": "Falcons",
-          "price": 0.355
-        }
-      ],
-      "volume": 358421.43834999995,
-      "liquidity": 113737.1105,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6902917",
-      "question": "Falcons vs. Vikings",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.145,
-      "outcomes": [
-        {
-          "id": "6902917-0",
-          "title": "Falcons",
-          "price": 0.145
-        },
-        {
-          "id": "6902917-1",
-          "title": "Vikings",
-          "price": 0.855
-        }
-      ],
-      "volume": 295372.805679,
-      "liquidity": 517695.0096,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6939284",
-      "question": "Saints vs. Bengals: O/U 48.5",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.1,
-      "outcomes": [
-        {
-          "id": "6939284-0",
-          "title": "Over",
-          "price": 0.1
-        },
-        {
-          "id": "6939284-1",
-          "title": "Under",
-          "price": 0.9
-        }
-      ],
-      "volume": 267517.63029700005,
-      "liquidity": 60278.2045,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "7058801",
-      "question": "Lakers vs. Grizzlies",
-      "category": "General",
-      "endDate": "2026-11-29T21:00:00Z",
-      "yesPrice": 0.645,
-      "outcomes": [
-        {
-          "id": "7058801-0",
-          "title": "Lakers",
-          "price": 0.645
-        },
-        {
-          "id": "7058801-1",
-          "title": "Grizzlies",
-          "price": 0.355
-        }
-      ],
-      "volume": 267507.156467,
-      "liquidity": 270827.4316,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "5336560",
-      "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
-      "category": "General",
-      "endDate": "2026-11-30T04:59:00Z",
-      "yesPrice": 0.135,
-      "outcomes": [
-        {
-          "id": "5336560-0",
-          "title": "Yes",
-          "price": 0.135
-        },
-        {
-          "id": "5336560-1",
-          "title": "No",
-          "price": 0.865
-        }
-      ],
-      "volume": 1032947.2284560002,
-      "liquidity": 66042.2902,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6938552",
-      "question": "Spread: Texans (-6.5)",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.25,
-      "outcomes": [
-        {
-          "id": "6938552-0",
-          "title": "Texans",
-          "price": 0.25
-        },
-        {
-          "id": "6938552-1",
-          "title": "Ravens",
-          "price": 0.75
-        }
-      ],
-      "volume": 224761.317933,
-      "liquidity": 54744.2627,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6938835",
-      "question": "Spread: Browns (-4.5)",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.545,
-      "outcomes": [
-        {
-          "id": "6938835-0",
-          "title": "Browns",
-          "price": 0.545
-        },
-        {
-          "id": "6938835-1",
-          "title": "Raiders",
-          "price": 0.455
-        }
-      ],
-      "volume": 270420.15669199993,
-      "liquidity": 225367.0043,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "3215007",
-      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-      "category": "General",
-      "endDate": "2026-12-09T23:59:00Z",
-      "yesPrice": 0.0375,
-      "outcomes": [
-        {
-          "id": "3215007-0",
-          "title": "Yes",
-          "price": 0.0375
-        },
-        {
-          "id": "3215007-1",
-          "title": "No",
-          "price": 0.9625
-        }
-      ],
-      "volume": 18496005.227374,
-      "liquidity": 759757.85234,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6937976",
-      "question": "Spread: Jets (-6.5)",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.525,
-      "outcomes": [
-        {
-          "id": "6937976-0",
-          "title": "Jets",
-          "price": 0.525
-        },
-        {
-          "id": "6937976-1",
-          "title": "Dolphins",
-          "price": 0.475
-        }
-      ],
-      "volume": 202441.42850500002,
-      "liquidity": 78502.84,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "7277635",
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-      "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.655,
-      "outcomes": [
-        {
-          "id": "7277635-0",
-          "title": "Yes",
-          "price": 0.655
-        },
-        {
-          "id": "7277635-1",
-          "title": "No",
-          "price": 0.345
-        }
-      ],
-      "volume": 464503.37956599996,
-      "liquidity": 117900.531,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6937832",
-      "question": "Falcons vs. Vikings: O/U 40.5",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.755,
-      "outcomes": [
-        {
-          "id": "6937832-0",
-          "title": "Over",
-          "price": 0.755
-        },
-        {
-          "id": "6937832-1",
-          "title": "Under",
-          "price": 0.245
-        }
-      ],
-      "volume": 188199.24737399994,
-      "liquidity": 71423.82,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "682705",
-      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-      "category": "General",
-      "endDate": "2026-10-28T03:59:00Z",
-      "yesPrice": 0.067,
-      "outcomes": [
-        {
-          "id": "682705-0",
-          "title": "Yes",
-          "price": 0.067
-        },
-        {
-          "id": "682705-1",
-          "title": "No",
-          "price": 0.933
-        }
-      ],
-      "volume": 36970292.555572,
-      "liquidity": 175972.40808,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "7448756",
-      "question": "Davis Cup: Flavio Cobolli vs. Carlos Alcaraz",
-      "category": "General",
-      "endDate": "2026-12-06T15:10:00Z",
-      "yesPrice": 0.0415,
-      "outcomes": [
-        {
-          "id": "7448756-0",
-          "title": "Flavio Cobolli",
-          "price": 0.0415
-        },
-        {
-          "id": "7448756-1",
-          "title": "Carlos Alcaraz",
-          "price": 0.9585
-        }
-      ],
-      "volume": 181942.675715,
-      "liquidity": 74993.26224,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "7354146",
-      "question": "Will Santos FC win on 2026-11-29?",
-      "category": "General",
-      "endDate": "2026-11-29T19:00:00Z",
-      "yesPrice": 0.405,
-      "outcomes": [
-        {
-          "id": "7354146-0",
-          "title": "Yes",
-          "price": 0.405
-        },
-        {
-          "id": "7354146-1",
-          "title": "No",
-          "price": 0.595
-        }
-      ],
-      "volume": 175598.43805699996,
-      "liquidity": 62360.3973,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "6938269",
-      "question": "Spread: Colts (-3.5)",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.09,
-      "outcomes": [
-        {
-          "id": "6938269-0",
-          "title": "Colts",
-          "price": 0.09
-        },
-        {
-          "id": "6938269-1",
-          "title": "Giants",
-          "price": 0.91
-        }
-      ],
-      "volume": 181352.49046000003,
-      "liquidity": 40107.1405,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "7234999",
-      "question": "Will Villarreal CF win on 2026-11-29?",
-      "category": "General",
-      "endDate": "2026-11-29T17:30:00Z",
-      "yesPrice": 0.685,
-      "outcomes": [
-        {
-          "id": "7234999-0",
-          "title": "Yes",
-          "price": 0.685
-        },
-        {
-          "id": "7234999-1",
-          "title": "No",
-          "price": 0.315
-        }
-      ],
-      "volume": 152478.79106800002,
-      "liquidity": 146514.7432,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "4662693",
-      "question": "Will Anthropic announce bankruptcy by December 31, 2027?",
-      "category": "General",
-      "endDate": "2028-01-01T04:59:00Z",
-      "yesPrice": 0.09,
-      "outcomes": [
-        {
-          "id": "4662693-0",
-          "title": "Yes",
-          "price": 0.09
-        },
-        {
-          "id": "4662693-1",
-          "title": "No",
-          "price": 0.91
-        }
-      ],
-      "volume": 2694914.8262879993,
-      "liquidity": 76777.2143,
-      "lastUpdated": "2026-11-29T19:06:47.997Z"
-    },
-    {
-      "id": "7362305",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-      "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.615,
-      "outcomes": [
-        {
-          "id": "7362305-0",
-          "title": "Yes",
-          "price": 0.615
-        },
-        {
-          "id": "7362305-1",
-          "title": "No",
-          "price": 0.385
-        }
-      ],
-      "volume": 263704.124606,
-      "liquidity": 129659.7387,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "7058812",
-      "question": "Heat vs. Cavaliers",
-      "category": "General",
-      "endDate": "2026-11-29T23:00:00Z",
-      "yesPrice": 0.485,
-      "outcomes": [
-        {
-          "id": "7058812-0",
-          "title": "Heat",
-          "price": 0.485
-        },
-        {
-          "id": "7058812-1",
-          "title": "Cavaliers",
-          "price": 0.515
-        }
-      ],
-      "volume": 157266.16195899996,
-      "liquidity": 305510.663,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "6902950",
-      "question": "Seahawks vs. 49ers",
-      "category": "General",
-      "endDate": "2026-11-29T21:25:00Z",
-      "yesPrice": 0.535,
-      "outcomes": [
-        {
-          "id": "6902950-0",
-          "title": "Seahawks",
-          "price": 0.535
-        },
-        {
-          "id": "6902950-1",
-          "title": "49ers",
-          "price": 0.465
-        }
-      ],
-      "volume": 226219.429465,
-      "liquidity": 1040311.5126,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "679022",
-      "question": "Will David Lisnard win the 2027 French presidential election?",
-      "category": "General",
-      "endDate": "2027-04-19T03:59:00Z",
-      "yesPrice": 0.2185,
-      "outcomes": [
-        {
-          "id": "679022-0",
-          "title": "Yes",
-          "price": 0.2185
-        },
-        {
-          "id": "679022-1",
-          "title": "No",
-          "price": 0.7815
-        }
-      ],
-      "volume": 9586015.046105001,
-      "liquidity": 369868.25294,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "679028",
-      "question": "Will François Hollande win the 2027 French presidential election?",
-      "category": "General",
-      "endDate": "2027-04-19T03:59:00Z",
-      "yesPrice": 0.0705,
-      "outcomes": [
-        {
-          "id": "679028-0",
-          "title": "Yes",
-          "price": 0.0705
-        },
-        {
-          "id": "679028-1",
-          "title": "No",
-          "price": 0.9295
-        }
-      ],
-      "volume": 4256513.295066001,
-      "liquidity": 233342.90221,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "7362306",
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-      "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.715,
-      "outcomes": [
-        {
-          "id": "7362306-0",
-          "title": "Yes",
-          "price": 0.715
-        },
-        {
-          "id": "7362306-1",
-          "title": "No",
-          "price": 0.285
-        }
-      ],
-      "volume": 220783.543946,
-      "liquidity": 133954.767,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "6938834",
-      "question": "Spread: Browns (-3.5)",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.575,
-      "outcomes": [
-        {
-          "id": "6938834-0",
-          "title": "Browns",
-          "price": 0.575
-        },
-        {
-          "id": "6938834-1",
-          "title": "Raiders",
-          "price": 0.425
-        }
-      ],
-      "volume": 152376.837765,
-      "liquidity": 213796.3657,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "3215008",
-      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-      "category": "General",
-      "endDate": "2026-12-09T23:59:00Z",
-      "yesPrice": 0.945,
-      "outcomes": [
-        {
-          "id": "3215008-0",
-          "title": "Yes",
-          "price": 0.945
-        },
-        {
-          "id": "3215008-1",
-          "title": "No",
-          "price": 0.055
-        }
-      ],
-      "volume": 14407720.559572,
-      "liquidity": 1878784.445,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "682708",
-      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "category": "General",
-      "endDate": "2026-10-28T03:59:00Z",
-      "yesPrice": 0.904,
-      "outcomes": [
-        {
-          "id": "682708-0",
-          "title": "Yes",
-          "price": 0.904
-        },
-        {
-          "id": "682708-1",
-          "title": "No",
-          "price": 0.096
-        }
-      ],
-      "volume": 11645700.613635002,
-      "liquidity": 88163.04932,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "7354143",
-      "question": "Will CR Flamengo win on 2026-11-29?",
-      "category": "General",
-      "endDate": "2026-11-29T19:00:00Z",
-      "yesPrice": 0.535,
-      "outcomes": [
-        {
-          "id": "7354143-0",
-          "title": "Yes",
-          "price": 0.535
-        },
-        {
-          "id": "7354143-1",
-          "title": "No",
-          "price": 0.465
-        }
-      ],
-      "volume": 111094.27019200005,
-      "liquidity": 57194.1724,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
       "id": "7451186",
       "question": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
       "category": "General",
       "endDate": "2026-11-30T12:00:00Z",
-      "yesPrice": 0.495,
+      "yesPrice": 0.485,
       "outcomes": [
         {
           "id": "7451186-0",
           "title": "Liquid",
-          "price": 0.495
+          "price": 0.485
         },
         {
           "id": "7451186-1",
           "title": "MIBR",
-          "price": 0.505
+          "price": 0.515
         }
       ],
-      "volume": 120633.45607799999,
-      "liquidity": 325925.0814,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 852869.424086,
+      "liquidity": 1393091.2308,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
-      "id": "7235971",
-      "question": "Will BV Borussia 09 Dortmund win on 2026-11-29?",
-      "category": "General",
-      "endDate": "2026-11-29T18:30:00Z",
-      "yesPrice": 0.635,
-      "outcomes": [
-        {
-          "id": "7235971-0",
-          "title": "Yes",
-          "price": 0.635
-        },
-        {
-          "id": "7235971-1",
-          "title": "No",
-          "price": 0.365
-        }
-      ],
-      "volume": 116682.55599900002,
-      "liquidity": 122850.75,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "4418549",
-      "question": "Will AI solve the Riemann Hypothesis in 2026?",
-      "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.42,
-      "outcomes": [
-        {
-          "id": "4418549-0",
-          "title": "Yes",
-          "price": 0.42
-        },
-        {
-          "id": "4418549-1",
-          "title": "No",
-          "price": 0.58
-        }
-      ],
-      "volume": 860676.091101,
-      "liquidity": 28949.2044,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "6938991",
-      "question": "Raiders vs. Browns: O/U 36.5",
+      "id": "6902904",
+      "question": "Raiders vs. Browns",
       "category": "General",
       "endDate": "2026-11-29T18:00:00Z",
+      "yesPrice": 0.275,
+      "outcomes": [
+        {
+          "id": "6902904-0",
+          "title": "Raiders",
+          "price": 0.275
+        },
+        {
+          "id": "6902904-1",
+          "title": "Browns",
+          "price": 0.725
+        }
+      ],
+      "volume": 871212.3354530002,
+      "liquidity": 2450169.0228,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "7058818",
+      "question": "Magic vs. Pistons",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.765,
+      "outcomes": [
+        {
+          "id": "7058818-0",
+          "title": "Magic",
+          "price": 0.765
+        },
+        {
+          "id": "7058818-1",
+          "title": "Pistons",
+          "price": 0.235
+        }
+      ],
+      "volume": 667069.5059739999,
+      "liquidity": 185338.8346,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "7058830",
+      "question": "Pelicans vs. Trail Blazers",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
       "yesPrice": 0.575,
       "outcomes": [
         {
-          "id": "6938991-0",
-          "title": "Over",
+          "id": "7058830-0",
+          "title": "Pelicans",
           "price": 0.575
         },
         {
-          "id": "6938991-1",
-          "title": "Under",
+          "id": "7058830-1",
+          "title": "Trail Blazers",
           "price": 0.425
         }
       ],
-      "volume": 114751.79936399998,
-      "liquidity": 143933.0676,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 640224.4117779998,
+      "liquidity": 443814.7414,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
-      "id": "701501",
-      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "id": "7058826",
+      "question": "Nuggets vs. Raptors",
       "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.525,
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.675,
       "outcomes": [
         {
-          "id": "701501-0",
+          "id": "7058826-0",
+          "title": "Nuggets",
+          "price": 0.675
+        },
+        {
+          "id": "7058826-1",
+          "title": "Raptors",
+          "price": 0.325
+        }
+      ],
+      "volume": 350160.91918799997,
+      "liquidity": 163279.5526,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "559652",
+      "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+      "category": "General",
+      "endDate": "2028-11-08T04:59:00Z",
+      "yesPrice": 0.1155,
+      "outcomes": [
+        {
+          "id": "559652-0",
           "title": "Yes",
-          "price": 0.525
+          "price": 0.1155
         },
         {
-          "id": "701501-1",
+          "id": "559652-1",
           "title": "No",
-          "price": 0.475
+          "price": 0.8845
         }
       ],
-      "volume": 9963417.149408,
-      "liquidity": 93111.3555,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 29184409.014666997,
+      "liquidity": 336181.97614,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
-      "id": "6902902",
-      "question": "Saints vs. Bengals",
+      "id": "6938837",
+      "question": "Spread: Browns (-6.5)",
       "category": "General",
       "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.115,
+      "yesPrice": 0.485,
       "outcomes": [
         {
-          "id": "6902902-0",
-          "title": "Saints",
-          "price": 0.115
+          "id": "6938837-0",
+          "title": "Browns",
+          "price": 0.485
         },
         {
-          "id": "6902902-1",
-          "title": "Bengals",
-          "price": 0.885
+          "id": "6938837-1",
+          "title": "Raiders",
+          "price": 0.515
         }
       ],
-      "volume": 116017.69564499999,
-      "liquidity": 434984.2343,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 257516.146724,
+      "liquidity": 995803.6146,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
-      "id": "6938252",
-      "question": "Spread: Giants (-3.5)",
+      "id": "7439933",
+      "question": "Pelicans vs. Trail Blazers: O/U 228.5",
       "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.725,
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.075,
       "outcomes": [
         {
-          "id": "6938252-0",
-          "title": "Giants",
-          "price": 0.725
-        },
-        {
-          "id": "6938252-1",
-          "title": "Colts",
-          "price": 0.275
-        }
-      ],
-      "volume": 108816.89125,
-      "liquidity": 41570.062,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "6938429",
-      "question": "Giants vs. Colts: O/U 42.5",
-      "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.9645,
-      "outcomes": [
-        {
-          "id": "6938429-0",
+          "id": "7439933-0",
           "title": "Over",
-          "price": 0.9645
+          "price": 0.075
         },
         {
-          "id": "6938429-1",
+          "id": "7439933-1",
           "title": "Under",
-          "price": 0.0355
+          "price": 0.925
         }
       ],
-      "volume": 109199.324925,
-      "liquidity": 49547.28119,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "2243499",
-      "question": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-      "category": "General",
-      "endDate": "2027-01-01T00:00:00Z",
-      "yesPrice": 0.875,
-      "outcomes": [
-        {
-          "id": "2243499-0",
-          "title": "Yes",
-          "price": 0.875
-        },
-        {
-          "id": "2243499-1",
-          "title": "No",
-          "price": 0.125
-        }
-      ],
-      "volume": 489994.5743300001,
-      "liquidity": 104855.9272,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 228980.41368799997,
+      "liquidity": 35799.1016,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
       "id": "2243322",
@@ -1008,97 +194,361 @@
           "price": 0.9575
         }
       ],
-      "volume": 1776943.5129410003,
-      "liquidity": 152661.78385,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 1895112.9927090001,
+      "liquidity": 150919.08034,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
-      "id": "6938253",
-      "question": "Spread: Giants (-4.5)",
+      "id": "2243499",
+      "question": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
       "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.695,
+      "endDate": "2027-01-01T00:00:00Z",
+      "yesPrice": 0.875,
       "outcomes": [
         {
-          "id": "6938253-0",
-          "title": "Giants",
-          "price": 0.695
-        },
-        {
-          "id": "6938253-1",
-          "title": "Colts",
-          "price": 0.305
-        }
-      ],
-      "volume": 105358.68719,
-      "liquidity": 42979.6746,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "1339767",
-      "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.279,
-      "outcomes": [
-        {
-          "id": "1339767-0",
+          "id": "2243499-0",
           "title": "Yes",
-          "price": 0.279
+          "price": 0.875
         },
         {
-          "id": "1339767-1",
+          "id": "2243499-1",
           "title": "No",
-          "price": 0.721
+          "price": 0.125
         }
       ],
-      "volume": 7566120.971992,
-      "liquidity": 129290.56189,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 608383.6931409999,
+      "liquidity": 373334.0202,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
-      "id": "6939409",
-      "question": "Spread: Jaguars (-13.5)",
+      "id": "3215007",
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "category": "General",
-      "endDate": "2026-11-29T21:05:00Z",
-      "yesPrice": 0.715,
+      "endDate": "2026-12-09T23:59:00Z",
+      "yesPrice": 0.035,
       "outcomes": [
         {
-          "id": "6939409-0",
-          "title": "Jaguars",
-          "price": 0.715
+          "id": "3215007-0",
+          "title": "Yes",
+          "price": 0.035
         },
         {
-          "id": "6939409-1",
-          "title": "Titans",
-          "price": 0.285
+          "id": "3215007-1",
+          "title": "No",
+          "price": 0.965
         }
       ],
-      "volume": 98025.258765,
-      "liquidity": 62086.1572,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 18550667.260587998,
+      "liquidity": 897219.30775,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
     },
     {
-      "id": "7277632",
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
+      "id": "7362306",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
       "category": "General",
       "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.415,
+      "yesPrice": 0.745,
       "outcomes": [
         {
-          "id": "7277632-0",
+          "id": "7362306-0",
           "title": "Yes",
-          "price": 0.415
+          "price": 0.745
         },
         {
-          "id": "7277632-1",
+          "id": "7362306-1",
           "title": "No",
-          "price": 0.585
+          "price": 0.255
         }
       ],
-      "volume": 479999.027434,
-      "liquidity": 145367.6361,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 276428.657431,
+      "liquidity": 51822.8533,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "4418549",
+      "question": "Will AI solve the Riemann Hypothesis in 2026?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.64,
+      "outcomes": [
+        {
+          "id": "4418549-0",
+          "title": "Yes",
+          "price": 0.64
+        },
+        {
+          "id": "4418549-1",
+          "title": "No",
+          "price": 0.36
+        }
+      ],
+      "volume": 1009224.863448,
+      "liquidity": 43466.8564,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "7438873",
+      "question": "Magic vs. Pistons: O/U 203.5",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.905,
+      "outcomes": [
+        {
+          "id": "7438873-0",
+          "title": "Over",
+          "price": 0.905
+        },
+        {
+          "id": "7438873-1",
+          "title": "Under",
+          "price": 0.095
+        }
+      ],
+      "volume": 170413.17914999998,
+      "liquidity": 36258.4823,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "679022",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
+      "category": "General",
+      "endDate": "2027-04-19T03:59:00Z",
+      "yesPrice": 0.2185,
+      "outcomes": [
+        {
+          "id": "679022-0",
+          "title": "Yes",
+          "price": 0.2185
+        },
+        {
+          "id": "679022-1",
+          "title": "No",
+          "price": 0.7815
+        }
+      ],
+      "volume": 9628883.082979001,
+      "liquidity": 347196.5634,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "7362305",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.625,
+      "outcomes": [
+        {
+          "id": "7362305-0",
+          "title": "Yes",
+          "price": 0.625
+        },
+        {
+          "id": "7362305-1",
+          "title": "No",
+          "price": 0.375
+        }
+      ],
+      "volume": 275574.7733710001,
+      "liquidity": 194724.3474,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "682705",
+      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "category": "General",
+      "endDate": "2026-10-28T03:59:00Z",
+      "yesPrice": 0.0825,
+      "outcomes": [
+        {
+          "id": "682705-0",
+          "title": "Yes",
+          "price": 0.0825
+        },
+        {
+          "id": "682705-1",
+          "title": "No",
+          "price": 0.9175
+        }
+      ],
+      "volume": 37029269.800477006,
+      "liquidity": 177659.65509,
+      "lastUpdated": "2026-11-30T01:15:47.387Z"
+    },
+    {
+      "id": "7451213",
+      "question": "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
+      "category": "General",
+      "endDate": "2026-11-30T14:30:00Z",
+      "yesPrice": 0.365,
+      "outcomes": [
+        {
+          "id": "7451213-0",
+          "title": "FlyQuest",
+          "price": 0.365
+        },
+        {
+          "id": "7451213-1",
+          "title": "Eternal Fire",
+          "price": 0.635
+        }
+      ],
+      "volume": 157284.75101699997,
+      "liquidity": 211998.5525,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "4662693",
+      "question": "Will Anthropic announce bankruptcy by December 31, 2027?",
+      "category": "General",
+      "endDate": "2028-01-01T04:59:00Z",
+      "yesPrice": 0.085,
+      "outcomes": [
+        {
+          "id": "4662693-0",
+          "title": "Yes",
+          "price": 0.085
+        },
+        {
+          "id": "4662693-1",
+          "title": "No",
+          "price": 0.915
+        }
+      ],
+      "volume": 2695003.956713,
+      "liquidity": 95586.1213,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "6938991",
+      "question": "Raiders vs. Browns: O/U 36.5",
+      "category": "General",
+      "endDate": "2026-11-29T18:00:00Z",
+      "yesPrice": 0.525,
+      "outcomes": [
+        {
+          "id": "6938991-0",
+          "title": "Over",
+          "price": 0.525
+        },
+        {
+          "id": "6938991-1",
+          "title": "Under",
+          "price": 0.475
+        }
+      ],
+      "volume": 137744.13550299997,
+      "liquidity": 306434.7384,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "3215008",
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "category": "General",
+      "endDate": "2026-12-09T23:59:00Z",
+      "yesPrice": 0.945,
+      "outcomes": [
+        {
+          "id": "3215008-0",
+          "title": "Yes",
+          "price": 0.945
+        },
+        {
+          "id": "3215008-1",
+          "title": "No",
+          "price": 0.055
+        }
+      ],
+      "volume": 14447447.176818002,
+      "liquidity": 1972428.4472,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7441292",
+      "question": "Will Bitcoin dip to $58,000 on November 29?",
+      "category": "General",
+      "endDate": "2026-11-30T05:00:00Z",
+      "yesPrice": 0.0305,
+      "outcomes": [
+        {
+          "id": "7441292-0",
+          "title": "Yes",
+          "price": 0.0305
+        },
+        {
+          "id": "7441292-1",
+          "title": "No",
+          "price": 0.9695
+        }
+      ],
+      "volume": 136251.139708,
+      "liquidity": 30836.10233,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7429670",
+      "question": "Nuggets vs. Raptors: O/U 221.5",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.885,
+      "outcomes": [
+        {
+          "id": "7429670-0",
+          "title": "Over",
+          "price": 0.885
+        },
+        {
+          "id": "7429670-1",
+          "title": "Under",
+          "price": 0.115
+        }
+      ],
+      "volume": 128047.521671,
+      "liquidity": 30689.55437,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7277654",
+      "question": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+      "category": "General",
+      "endDate": "2027-02-01T04:59:00Z",
+      "yesPrice": 0.535,
+      "outcomes": [
+        {
+          "id": "7277654-0",
+          "title": "Yes",
+          "price": 0.535
+        },
+        {
+          "id": "7277654-1",
+          "title": "No",
+          "price": 0.465
+        }
+      ],
+      "volume": 392919.05528999993,
+      "liquidity": 155842.6785,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7451202",
+      "question": "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Stage 2",
+      "category": "General",
+      "endDate": "2026-11-30T14:30:00Z",
+      "yesPrice": 0.405,
+      "outcomes": [
+        {
+          "id": "7451202-0",
+          "title": "Astralis",
+          "price": 0.405
+        },
+        {
+          "id": "7451202-1",
+          "title": "TheMongolz",
+          "price": 0.595
+        }
+      ],
+      "volume": 109357.12038200001,
+      "liquidity": 272524.6638,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
       "id": "7277903",
@@ -1118,31 +568,31 @@
           "price": 0.405
         }
       ],
-      "volume": 192227.21134400004,
-      "liquidity": 200630.7715,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 204875.681344,
+      "liquidity": 215530.0511,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "7398281",
-      "question": "Will Bitcoin reach $62,000 November 23-29?",
+      "id": "7277635",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
       "category": "General",
-      "endDate": "2026-11-30T05:00:00Z",
-      "yesPrice": 0.217,
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.675,
       "outcomes": [
         {
-          "id": "7398281-0",
+          "id": "7277635-0",
           "title": "Yes",
-          "price": 0.217
+          "price": 0.675
         },
         {
-          "id": "7398281-1",
+          "id": "7277635-1",
           "title": "No",
-          "price": 0.783
+          "price": 0.325
         }
       ],
-      "volume": 109514.71903700002,
-      "liquidity": 44014.66209,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 469241.97762500006,
+      "liquidity": 146097.6131,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
       "id": "7278024",
@@ -1162,75 +612,185 @@
           "price": 0.675
         }
       ],
-      "volume": 113783.983018,
-      "liquidity": 56893.4314,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 126582.99016100001,
+      "liquidity": 34343.8923,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "7276616",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+      "id": "1339767",
+      "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
       "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.475,
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.2955,
       "outcomes": [
         {
-          "id": "7276616-0",
+          "id": "1339767-0",
           "title": "Yes",
-          "price": 0.475
+          "price": 0.2955
         },
         {
-          "id": "7276616-1",
+          "id": "1339767-1",
           "title": "No",
-          "price": 0.525
+          "price": 0.7045
         }
       ],
-      "volume": 422508.749193,
-      "liquidity": 173485.0013,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 7591530.7354500005,
+      "liquidity": 131266.39768,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "701502",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "category": "General",
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.132,
+      "outcomes": [
+        {
+          "id": "701502-0",
+          "title": "Yes",
+          "price": 0.132
+        },
+        {
+          "id": "701502-1",
+          "title": "No",
+          "price": 0.868
+        }
+      ],
+      "volume": 11459431.774934,
+      "liquidity": 125309.56353,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
       "id": "2243316",
       "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
       "category": "General",
       "endDate": "2027-07-01T03:59:00Z",
-      "yesPrice": 0.0365,
+      "yesPrice": 0.037,
       "outcomes": [
         {
           "id": "2243316-0",
           "title": "Yes",
-          "price": 0.0365
+          "price": 0.037
         },
         {
           "id": "2243316-1",
           "title": "No",
-          "price": 0.9635
+          "price": 0.963
         }
       ],
-      "volume": 1711522.8577470002,
-      "liquidity": 192494.87643,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 1724270.511916,
+      "liquidity": 196879.07282,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "7058806",
-      "question": "Celtics vs. Spurs",
+      "id": "679028",
+      "question": "Will François Hollande win the 2027 French presidential election?",
       "category": "General",
-      "endDate": "2026-11-29T21:00:00Z",
-      "yesPrice": 0.375,
+      "endDate": "2027-04-19T03:59:00Z",
+      "yesPrice": 0.0635,
       "outcomes": [
         {
-          "id": "7058806-0",
-          "title": "Celtics",
-          "price": 0.375
+          "id": "679028-0",
+          "title": "Yes",
+          "price": 0.0635
         },
         {
-          "id": "7058806-1",
-          "title": "Spurs",
-          "price": 0.625
+          "id": "679028-1",
+          "title": "No",
+          "price": 0.9365
         }
       ],
-      "volume": 96649.504717,
-      "liquidity": 305986.9332,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 4275714.997826001,
+      "liquidity": 247128.3757,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7438854",
+      "question": "Spread: Pistons (-3.5)",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.125,
+      "outcomes": [
+        {
+          "id": "7438854-0",
+          "title": "Pistons",
+          "price": 0.125
+        },
+        {
+          "id": "7438854-1",
+          "title": "Magic",
+          "price": 0.875
+        }
+      ],
+      "volume": 99247.603712,
+      "liquidity": 40968.6064,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "701501",
+      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "category": "General",
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.565,
+      "outcomes": [
+        {
+          "id": "701501-0",
+          "title": "Yes",
+          "price": 0.565
+        },
+        {
+          "id": "701501-1",
+          "title": "No",
+          "price": 0.435
+        }
+      ],
+      "volume": 9972790.839290999,
+      "liquidity": 98477.9154,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "6507392",
+      "question": "Will Bitcoin dip to $55,000 in November?",
+      "category": "General",
+      "endDate": "2026-12-01T05:00:00Z",
+      "yesPrice": 0.0445,
+      "outcomes": [
+        {
+          "id": "6507392-0",
+          "title": "Yes",
+          "price": 0.0445
+        },
+        {
+          "id": "6507392-1",
+          "title": "No",
+          "price": 0.9555
+        }
+      ],
+      "volume": 1697425.049251,
+      "liquidity": 63804.76515,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7277464",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.265,
+      "outcomes": [
+        {
+          "id": "7277464-0",
+          "title": "Yes",
+          "price": 0.265
+        },
+        {
+          "id": "7277464-1",
+          "title": "No",
+          "price": 0.735
+        }
+      ],
+      "volume": 355390.266792,
+      "liquidity": 122893.0041,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
       "id": "7362370",
@@ -1250,208 +810,560 @@
           "price": 0.315
         }
       ],
-      "volume": 245508.583353,
-      "liquidity": 172140.561,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 299669.625752,
+      "liquidity": 118710.3908,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "7276618",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "id": "7438858",
+      "question": "Magic vs. Pistons: O/U 205.5",
       "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.695,
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.835,
       "outcomes": [
         {
-          "id": "7276618-0",
-          "title": "Yes",
-          "price": 0.695
+          "id": "7438858-0",
+          "title": "Over",
+          "price": 0.835
         },
         {
-          "id": "7276618-1",
-          "title": "No",
-          "price": 0.305
+          "id": "7438858-1",
+          "title": "Under",
+          "price": 0.165
         }
       ],
-      "volume": 135406.93041100004,
-      "liquidity": 128286.9134,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 90489.203898,
+      "liquidity": 33059.6927,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "7441292",
-      "question": "Will Bitcoin dip to $58,000 on November 29?",
+      "id": "7451175",
+      "question": "Counter-Strike: THE ONE vs Nemiga (BO3) - PGL Major Singapore Stage 2",
       "category": "General",
-      "endDate": "2026-11-30T05:00:00Z",
-      "yesPrice": 0.055,
+      "endDate": "2026-11-30T12:00:00Z",
+      "yesPrice": 0.395,
       "outcomes": [
         {
-          "id": "7441292-0",
-          "title": "Yes",
-          "price": 0.055
+          "id": "7451175-0",
+          "title": "THE ONE",
+          "price": 0.395
         },
         {
-          "id": "7441292-1",
-          "title": "No",
-          "price": 0.945
+          "id": "7451175-1",
+          "title": "Nemiga",
+          "price": 0.605
         }
       ],
-      "volume": 83222.435091,
-      "liquidity": 37143.4398,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 88943.050189,
+      "liquidity": 683318.3367,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
       "id": "678416",
       "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
       "category": "General",
       "endDate": "2027-01-08T04:59:00Z",
-      "yesPrice": 0.116,
+      "yesPrice": 0.12,
       "outcomes": [
         {
           "id": "678416-0",
           "title": "Yes",
-          "price": 0.116
+          "price": 0.12
         },
         {
           "id": "678416-1",
           "title": "No",
-          "price": 0.884
+          "price": 0.88
         }
       ],
-      "volume": 2172181.7885200004,
-      "liquidity": 181428.914,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 2191273.619856,
+      "liquidity": 200002.94404,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "665374",
-      "question": "Will the U.S. invade Iran before 2027?",
+      "id": "1535973",
+      "question": "Iran leadership change by December 31, 2026?",
       "category": "General",
       "endDate": "2027-01-01T04:59:00Z",
       "yesPrice": 0.045,
       "outcomes": [
         {
-          "id": "665374-0",
+          "id": "1535973-0",
           "title": "Yes",
           "price": 0.045
         },
         {
-          "id": "665374-1",
+          "id": "1535973-1",
           "title": "No",
           "price": 0.955
         }
       ],
-      "volume": 81933556.96892701,
-      "liquidity": 316329.7216,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 6730570.749837003,
+      "liquidity": 104795.1669,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "6938718",
-      "question": "Ravens vs. Texans: O/U 48.5",
+      "id": "7287077",
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
       "category": "General",
-      "endDate": "2026-11-29T18:00:00Z",
-      "yesPrice": 0.485,
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.06,
       "outcomes": [
         {
-          "id": "6938718-0",
-          "title": "Over",
-          "price": 0.485
-        },
-        {
-          "id": "6938718-1",
-          "title": "Under",
-          "price": 0.515
-        }
-      ],
-      "volume": 69673.302743,
-      "liquidity": 71926.9493,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "7058830",
-      "question": "Pelicans vs. Trail Blazers",
-      "category": "General",
-      "endDate": "2026-11-29T23:00:00Z",
-      "yesPrice": 0.215,
-      "outcomes": [
-        {
-          "id": "7058830-0",
-          "title": "Pelicans",
-          "price": 0.215
-        },
-        {
-          "id": "7058830-1",
-          "title": "Trail Blazers",
-          "price": 0.785
-        }
-      ],
-      "volume": 80063.79999,
-      "liquidity": 180484.2073,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
-    },
-    {
-      "id": "7351886",
-      "question": "Will Bitcoin dip to $58,000 November 23-29?",
-      "category": "General",
-      "endDate": "2026-11-30T05:00:00Z",
-      "yesPrice": 0.065,
-      "outcomes": [
-        {
-          "id": "7351886-0",
+          "id": "7287077-0",
           "title": "Yes",
-          "price": 0.065
+          "price": 0.06
         },
         {
-          "id": "7351886-1",
+          "id": "7287077-1",
           "title": "No",
-          "price": 0.935
+          "price": 0.94
         }
       ],
-      "volume": 154825.156032,
-      "liquidity": 48742.744,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 1027663.2433489999,
+      "liquidity": 202335.3678,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "7278033",
-      "question": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
+      "id": "6031068",
+      "question": "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?",
       "category": "General",
-      "endDate": "2027-07-01T03:59:00Z",
-      "yesPrice": 0.275,
+      "endDate": "2026-11-30T04:59:00Z",
+      "yesPrice": 0.9685,
       "outcomes": [
         {
-          "id": "7278033-0",
+          "id": "6031068-0",
           "title": "Yes",
-          "price": 0.275
+          "price": 0.9685
         },
         {
-          "id": "7278033-1",
+          "id": "6031068-1",
           "title": "No",
-          "price": 0.725
+          "price": 0.0315
         }
       ],
-      "volume": 108697.90547099999,
-      "liquidity": 33812.8013,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 152095.40359399997,
+      "liquidity": 11748.00171,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     },
     {
-      "id": "6507392",
-      "question": "Will Bitcoin dip to $55,000 in November?",
+      "id": "7288834",
+      "question": "Will Bitcoin reach $62,500 in November?",
       "category": "General",
       "endDate": "2026-12-01T05:00:00Z",
-      "yesPrice": 0.0385,
+      "yesPrice": 0.19,
       "outcomes": [
         {
-          "id": "6507392-0",
+          "id": "7288834-0",
           "title": "Yes",
-          "price": 0.0385
+          "price": 0.19
         },
         {
-          "id": "6507392-1",
+          "id": "7288834-1",
           "title": "No",
-          "price": 0.9615
+          "price": 0.81
         }
       ],
-      "volume": 1678957.831245,
-      "liquidity": 66884.81631,
-      "lastUpdated": "2026-11-29T19:06:47.998Z"
+      "volume": 450381.56432999996,
+      "liquidity": 54630.9682,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7276616",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.505,
+      "outcomes": [
+        {
+          "id": "7276616-0",
+          "title": "Yes",
+          "price": 0.505
+        },
+        {
+          "id": "7276616-1",
+          "title": "No",
+          "price": 0.495
+        }
+      ],
+      "volume": 429719.55547,
+      "liquidity": 168224.7692,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7278028",
+      "question": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
+      "category": "General",
+      "endDate": "2027-04-01T03:59:00Z",
+      "yesPrice": 0.665,
+      "outcomes": [
+        {
+          "id": "7278028-0",
+          "title": "Yes",
+          "price": 0.665
+        },
+        {
+          "id": "7278028-1",
+          "title": "No",
+          "price": 0.335
+        }
+      ],
+      "volume": 253851.616203,
+      "liquidity": 65983.3967,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7277964",
+      "question": "Will the average Ornn B200 rental price in June 2027 be above $7.00?",
+      "category": "General",
+      "endDate": "2027-07-01T03:59:00Z",
+      "yesPrice": 0.675,
+      "outcomes": [
+        {
+          "id": "7277964-0",
+          "title": "Yes",
+          "price": 0.675
+        },
+        {
+          "id": "7277964-1",
+          "title": "No",
+          "price": 0.325
+        }
+      ],
+      "volume": 204046.38660700002,
+      "liquidity": 24659.8921,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7451215",
+      "question": "Map Handicap: EF (-1.5) vs FlyQuest (+1.5)",
+      "category": "General",
+      "endDate": "2026-11-30T14:30:00Z",
+      "yesPrice": 0.385,
+      "outcomes": [
+        {
+          "id": "7451215-0",
+          "title": "Eternal Fire",
+          "price": 0.385
+        },
+        {
+          "id": "7451215-1",
+          "title": "FlyQuest",
+          "price": 0.615
+        }
+      ],
+      "volume": 74271.67749,
+      "liquidity": 104116.7666,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7350617",
+      "question": "Will Bitcoin dip to $57,500 in November?",
+      "category": "General",
+      "endDate": "2026-12-01T05:00:00Z",
+      "yesPrice": 0.165,
+      "outcomes": [
+        {
+          "id": "7350617-0",
+          "title": "Yes",
+          "price": 0.165
+        },
+        {
+          "id": "7350617-1",
+          "title": "No",
+          "price": 0.835
+        }
+      ],
+      "volume": 167439.924107,
+      "liquidity": 57825.3401,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7058837",
+      "question": "Clippers vs. Warriors",
+      "category": "General",
+      "endDate": "2026-11-30T01:30:00Z",
+      "yesPrice": 0.425,
+      "outcomes": [
+        {
+          "id": "7058837-0",
+          "title": "Clippers",
+          "price": 0.425
+        },
+        {
+          "id": "7058837-1",
+          "title": "Warriors",
+          "price": 0.575
+        }
+      ],
+      "volume": 70875.175932,
+      "liquidity": 385526.5286,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7438958",
+      "question": "Pelicans vs. Trail Blazers: O/U 213.5",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.425,
+      "outcomes": [
+        {
+          "id": "7438958-0",
+          "title": "Over",
+          "price": 0.425
+        },
+        {
+          "id": "7438958-1",
+          "title": "Under",
+          "price": 0.575
+        }
+      ],
+      "volume": 69866.65614199998,
+      "liquidity": 63019.9957,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "682708",
+      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "category": "General",
+      "endDate": "2026-10-28T03:59:00Z",
+      "yesPrice": 0.8955,
+      "outcomes": [
+        {
+          "id": "682708-0",
+          "title": "Yes",
+          "price": 0.8955
+        },
+        {
+          "id": "682708-1",
+          "title": "No",
+          "price": 0.1045
+        }
+      ],
+      "volume": 11685923.458017997,
+      "liquidity": 102946.93655,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "6507426",
+      "question": "Will Ethereum dip to $1,500 in November?",
+      "category": "General",
+      "endDate": "2026-12-01T05:00:00Z",
+      "yesPrice": 0.038,
+      "outcomes": [
+        {
+          "id": "6507426-0",
+          "title": "Yes",
+          "price": 0.038
+        },
+        {
+          "id": "6507426-1",
+          "title": "No",
+          "price": 0.962
+        }
+      ],
+      "volume": 429883.94703300006,
+      "liquidity": 56653.78104,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7058840",
+      "question": "Timberwolves vs. Kings",
+      "category": "General",
+      "endDate": "2026-11-30T02:00:00Z",
+      "yesPrice": 0.775,
+      "outcomes": [
+        {
+          "id": "7058840-0",
+          "title": "Timberwolves",
+          "price": 0.775
+        },
+        {
+          "id": "7058840-1",
+          "title": "Kings",
+          "price": 0.225
+        }
+      ],
+      "volume": 75737.325259,
+      "liquidity": 274814.9347,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7278006",
+      "question": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+      "category": "General",
+      "endDate": "2027-02-01T04:59:00Z",
+      "yesPrice": 0.645,
+      "outcomes": [
+        {
+          "id": "7278006-0",
+          "title": "Yes",
+          "price": 0.645
+        },
+        {
+          "id": "7278006-1",
+          "title": "No",
+          "price": 0.355
+        }
+      ],
+      "volume": 417286.161747,
+      "liquidity": 188563.0837,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7438946",
+      "question": "Pelicans vs. Trail Blazers: O/U 215.5",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.335,
+      "outcomes": [
+        {
+          "id": "7438946-0",
+          "title": "Over",
+          "price": 0.335
+        },
+        {
+          "id": "7438946-1",
+          "title": "Under",
+          "price": 0.665
+        }
+      ],
+      "volume": 64314.48008600001,
+      "liquidity": 41974.5092,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "6935423",
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "category": "General",
+      "endDate": "2026-12-16T04:59:00Z",
+      "yesPrice": 0.685,
+      "outcomes": [
+        {
+          "id": "6935423-0",
+          "title": "Yes",
+          "price": 0.685
+        },
+        {
+          "id": "6935423-1",
+          "title": "No",
+          "price": 0.315
+        }
+      ],
+      "volume": 83971.417817,
+      "liquidity": 27785.644,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7277960",
+      "question": "Will the average Ornn B200 rental price in June 2027 be above $11.00?",
+      "category": "General",
+      "endDate": "2027-07-01T03:59:00Z",
+      "yesPrice": 0.295,
+      "outcomes": [
+        {
+          "id": "7277960-0",
+          "title": "Yes",
+          "price": 0.295
+        },
+        {
+          "id": "7277960-1",
+          "title": "No",
+          "price": 0.705
+        }
+      ],
+      "volume": 219688.22322100002,
+      "liquidity": 56987.0532,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "679021",
+      "question": "Will Édouard Philippe win the 2027 French presidential election?",
+      "category": "General",
+      "endDate": "2027-04-19T03:59:00Z",
+      "yesPrice": 0.038,
+      "outcomes": [
+        {
+          "id": "679021-0",
+          "title": "Yes",
+          "price": 0.038
+        },
+        {
+          "id": "679021-1",
+          "title": "No",
+          "price": 0.962
+        }
+      ],
+      "volume": 4224217.545996,
+      "liquidity": 213463.78338,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7439837",
+      "question": "Timberwolves vs. Kings: O/U 220.5",
+      "category": "General",
+      "endDate": "2026-11-30T02:00:00Z",
+      "yesPrice": 0.455,
+      "outcomes": [
+        {
+          "id": "7439837-0",
+          "title": "Over",
+          "price": 0.455
+        },
+        {
+          "id": "7439837-1",
+          "title": "Under",
+          "price": 0.545
+        }
+      ],
+      "volume": 34125.366363999994,
+      "liquidity": 91961.8479,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7429604",
+      "question": "Spread: Nuggets (-3.5)",
+      "category": "General",
+      "endDate": "2026-11-29T23:00:00Z",
+      "yesPrice": 0.515,
+      "outcomes": [
+        {
+          "id": "7429604-0",
+          "title": "Nuggets",
+          "price": 0.515
+        },
+        {
+          "id": "7429604-1",
+          "title": "Raptors",
+          "price": 0.485
+        }
+      ],
+      "volume": 62280.716262999995,
+      "liquidity": 50867.6554,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
+    },
+    {
+      "id": "7150681",
+      "question": "Will Bitcoin reach $65,000 in November?",
+      "category": "General",
+      "endDate": "2026-12-01T05:00:00Z",
+      "yesPrice": 0.0335,
+      "outcomes": [
+        {
+          "id": "7150681-0",
+          "title": "Yes",
+          "price": 0.0335
+        },
+        {
+          "id": "7150681-1",
+          "title": "No",
+          "price": 0.9665
+        }
+      ],
+      "volume": 487915.18040499993,
+      "liquidity": 90074.41714,
+      "lastUpdated": "2026-11-30T01:15:47.388Z"
     }
   ],
-  "lastUpdated": "2026-11-29T19:06:56.040Z"
+  "lastUpdated": "2026-11-30T01:15:56.228Z"
 }
