@@ -1,92 +1,136 @@
 {
   "markets": [
     {
-      "id": "3215013",
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "id": "1339768",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "General",
-      "endDate": "2027-01-28T04:59:00Z",
-      "yesPrice": 0.875,
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.0405,
       "outcomes": [
         {
-          "id": "3215013-0",
+          "id": "1339768-0",
           "title": "Yes",
-          "price": 0.875
+          "price": 0.0405
         },
         {
-          "id": "3215013-1",
+          "id": "1339768-1",
           "title": "No",
-          "price": 0.125
+          "price": 0.9595
         }
       ],
-      "volume": 6977143.105366,
-      "liquidity": 1499370.88730418,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 8987823.856364,
+      "liquidity": 108287.507192054,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
     },
     {
-      "id": "1107582",
-      "question": "US strike on Cuba by December 31?",
+      "id": "7739331",
+      "question": "Spurs vs. Knicks",
       "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.0855,
+      "endDate": "2026-12-25T17:00:00Z",
+      "yesPrice": 0.635,
       "outcomes": [
         {
-          "id": "1107582-0",
-          "title": "Yes",
-          "price": 0.0855
+          "id": "7739331-0",
+          "title": "Spurs",
+          "price": 0.635
         },
         {
-          "id": "1107582-1",
-          "title": "No",
-          "price": 0.9145
+          "id": "7739331-1",
+          "title": "Knicks",
+          "price": 0.365
         }
       ],
-      "volume": 6296374.155976,
-      "liquidity": 98228.92947767,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "8029422",
-      "question": "Counter-Strike: Kaleido Gaming vs Morningstar (BO3) - VOID Masters Group A",
-      "category": "General",
-      "endDate": "2026-12-25T14:00:00Z",
-      "yesPrice": 0.61,
-      "outcomes": [
-        {
-          "id": "8029422-0",
-          "title": "Kaleido Gaming",
-          "price": 0.61
-        },
-        {
-          "id": "8029422-1",
-          "title": "Morningstar",
-          "price": 0.39
-        }
-      ],
-      "volume": 162704.739135,
-      "liquidity": 31726.74135842,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 287096.143377,
+      "liquidity": 1009659.49363374,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
     },
     {
       "id": "4713962",
       "question": "Russia military action against an EU country by December 31, 2026?",
       "category": "General",
       "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.0375,
+      "yesPrice": 0.0385,
       "outcomes": [
         {
           "id": "4713962-0",
           "title": "Yes",
-          "price": 0.0375
+          "price": 0.0385
         },
         {
           "id": "4713962-1",
           "title": "No",
-          "price": 0.9625
+          "price": 0.9615
         }
       ],
-      "volume": 3293667.942702,
-      "liquidity": 229673.060713005,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 3321464.908387,
+      "liquidity": 261868.613957651,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
+    },
+    {
+      "id": "7978284",
+      "question": "Spurs vs. Knicks: O/U 214.5",
+      "category": "General",
+      "endDate": "2026-12-25T17:00:00Z",
+      "yesPrice": 0.445,
+      "outcomes": [
+        {
+          "id": "7978284-0",
+          "title": "Over",
+          "price": 0.445
+        },
+        {
+          "id": "7978284-1",
+          "title": "Under",
+          "price": 0.555
+        }
+      ],
+      "volume": 160782.673038,
+      "liquidity": 97896.25763938,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
+    },
+    {
+      "id": "679030",
+      "question": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
+      "category": "General",
+      "endDate": "2027-04-19T03:59:00Z",
+      "yesPrice": 0.105,
+      "outcomes": [
+        {
+          "id": "679030-0",
+          "title": "Yes",
+          "price": 0.105
+        },
+        {
+          "id": "679030-1",
+          "title": "No",
+          "price": 0.895
+        }
+      ],
+      "volume": 6288336.071543,
+      "liquidity": 895350.9801306,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
+    },
+    {
+      "id": "1107582",
+      "question": "US strike on Cuba by December 31?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.0885,
+      "outcomes": [
+        {
+          "id": "1107582-0",
+          "title": "Yes",
+          "price": 0.0885
+        },
+        {
+          "id": "1107582-1",
+          "title": "No",
+          "price": 0.9115
+        }
+      ],
+      "volume": 6321880.43064,
+      "liquidity": 117835.279821411,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
     },
     {
       "id": "7739343",
@@ -106,427 +150,75 @@
           "price": 0.495
         }
       ],
-      "volume": 158628.873206,
-      "liquidity": 153221.58137526,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "679030",
-      "question": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
-      "category": "General",
-      "endDate": "2027-04-19T03:59:00Z",
-      "yesPrice": 0.095,
-      "outcomes": [
-        {
-          "id": "679030-0",
-          "title": "Yes",
-          "price": 0.095
-        },
-        {
-          "id": "679030-1",
-          "title": "No",
-          "price": 0.905
-        }
-      ],
-      "volume": 6222741.13803,
-      "liquidity": 912946.75296537,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7580708",
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.465,
-      "outcomes": [
-        {
-          "id": "7580708-0",
-          "title": "Yes",
-          "price": 0.465
-        },
-        {
-          "id": "7580708-1",
-          "title": "No",
-          "price": 0.535
-        }
-      ],
-      "volume": 751596.36155,
-      "liquidity": 85587.398,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "8022550",
-      "question": "W35 Pune: Franziska Sziedat vs Arina Arifullina",
-      "category": "General",
-      "endDate": "2027-01-01T05:30:00Z",
-      "yesPrice": 0.495,
-      "outcomes": [
-        {
-          "id": "8022550-0",
-          "title": "Franziska Sziedat",
-          "price": 0.495
-        },
-        {
-          "id": "8022550-1",
-          "title": "Arina Arifullina",
-          "price": 0.505
-        }
-      ],
-      "volume": 103742.57594,
-      "liquidity": 132601.7093,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7704664",
-      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.1985,
-      "outcomes": [
-        {
-          "id": "7704664-0",
-          "title": "Yes",
-          "price": 0.1985
-        },
-        {
-          "id": "7704664-1",
-          "title": "No",
-          "price": 0.8015
-        }
-      ],
-      "volume": 610107.502419,
-      "liquidity": 58240.63571,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7488575",
-      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-      "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.885,
-      "outcomes": [
-        {
-          "id": "7488575-0",
-          "title": "Yes",
-          "price": 0.885
-        },
-        {
-          "id": "7488575-1",
-          "title": "No",
-          "price": 0.115
-        }
-      ],
-      "volume": 578667.685927,
-      "liquidity": 35894.20927038,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7739331",
-      "question": "Spurs vs. Knicks",
-      "category": "General",
-      "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.645,
-      "outcomes": [
-        {
-          "id": "7739331-0",
-          "title": "Spurs",
-          "price": 0.645
-        },
-        {
-          "id": "7739331-1",
-          "title": "Knicks",
-          "price": 0.355
-        }
-      ],
-      "volume": 125798.095506,
-      "liquidity": 226042.11870491,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7538657",
-      "question": "Will Bitcoin reach $60,000 in December?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.0355,
-      "outcomes": [
-        {
-          "id": "7538657-0",
-          "title": "Yes",
-          "price": 0.0355
-        },
-        {
-          "id": "7538657-1",
-          "title": "No",
-          "price": 0.9645
-        }
-      ],
-      "volume": 679617.495213,
-      "liquidity": 113793.039929047,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "2264328",
-      "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-      "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.035,
-      "outcomes": [
-        {
-          "id": "2264328-0",
-          "title": "Yes",
-          "price": 0.035
-        },
-        {
-          "id": "2264328-1",
-          "title": "No",
-          "price": 0.965
-        }
-      ],
-      "volume": 3407869.406971,
-      "liquidity": 137741.946984032,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7829913",
-      "question": "Will Elon Musk post 420-439 tweets from December 18 to December 25, 2026?",
-      "category": "General",
-      "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.0325,
-      "outcomes": [
-        {
-          "id": "7829913-0",
-          "title": "Yes",
-          "price": 0.0325
-        },
-        {
-          "id": "7829913-1",
-          "title": "No",
-          "price": 0.9675
-        }
-      ],
-      "volume": 162477.22916,
-      "liquidity": 15130.46289,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7494909",
-      "question": "Will Ethereum dip to $1,200 in December?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.039,
-      "outcomes": [
-        {
-          "id": "7494909-0",
-          "title": "Yes",
-          "price": 0.039
-        },
-        {
-          "id": "7494909-1",
-          "title": "No",
-          "price": 0.961
-        }
-      ],
-      "volume": 322529.660089,
-      "liquidity": 42858.85711,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7829911",
-      "question": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
-      "category": "General",
-      "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.6,
-      "outcomes": [
-        {
-          "id": "7829911-0",
-          "title": "Yes",
-          "price": 0.6
-        },
-        {
-          "id": "7829911-1",
-          "title": "No",
-          "price": 0.4
-        }
-      ],
-      "volume": 137833.562595,
-      "liquidity": 17427.842,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "1028586",
-      "question": "Variational FDV above $500M one day after launch?",
-      "category": "General",
-      "endDate": "2028-01-01T05:00:00Z",
-      "yesPrice": 0.895,
-      "outcomes": [
-        {
-          "id": "1028586-0",
-          "title": "Yes",
-          "price": 0.895
-        },
-        {
-          "id": "1028586-1",
-          "title": "No",
-          "price": 0.105
-        }
-      ],
-      "volume": 1328776.831713,
-      "liquidity": 49946.2068,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7905910",
-      "question": "Will the price of Bitcoin be above $48,000 on December 25?",
-      "category": "General",
-      "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.9615,
-      "outcomes": [
-        {
-          "id": "7905910-0",
-          "title": "Yes",
-          "price": 0.9615
-        },
-        {
-          "id": "7905910-1",
-          "title": "No",
-          "price": 0.0385
-        }
-      ],
-      "volume": 92385.077162,
-      "liquidity": 37501.59587,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7739350",
-      "question": "Nuggets vs. Warriors",
-      "category": "General",
-      "endDate": "2026-12-26T03:30:00Z",
-      "yesPrice": 0.625,
-      "outcomes": [
-        {
-          "id": "7739350-0",
-          "title": "Nuggets",
-          "price": 0.625
-        },
-        {
-          "id": "7739350-1",
-          "title": "Warriors",
-          "price": 0.375
-        }
-      ],
-      "volume": 94406.895352,
-      "liquidity": 120378.27364756,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7561663",
-      "question": "Will Bitcoin reach $55,000 in December?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.185,
-      "outcomes": [
-        {
-          "id": "7561663-0",
-          "title": "Yes",
-          "price": 0.185
-        },
-        {
-          "id": "7561663-1",
-          "title": "No",
-          "price": 0.815
-        }
-      ],
-      "volume": 613449.770171,
-      "liquidity": 63984.11863628,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7957363",
-      "question": "Will Bitcoin reach $52,000 December 21-27?",
-      "category": "General",
-      "endDate": "2026-12-28T05:00:00Z",
-      "yesPrice": 0.343,
-      "outcomes": [
-        {
-          "id": "7957363-0",
-          "title": "Yes",
-          "price": 0.343
-        },
-        {
-          "id": "7957363-1",
-          "title": "No",
-          "price": 0.657
-        }
-      ],
-      "volume": 187806.584636,
-      "liquidity": 40456.56126,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7987396",
-      "question": "Will Trump veto the chip export bill?",
-      "category": "General",
-      "endDate": "2027-04-01T03:59:00Z",
-      "yesPrice": 0.09,
-      "outcomes": [
-        {
-          "id": "7987396-0",
-          "title": "Yes",
-          "price": 0.09
-        },
-        {
-          "id": "7987396-1",
-          "title": "No",
-          "price": 0.91
-        }
-      ],
-      "volume": 107079.378335,
-      "liquidity": 16005.91345068,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7838436",
-      "question": "Spread: Bills (-3.5)",
-      "category": "General",
-      "endDate": "2026-12-25T21:30:00Z",
-      "yesPrice": 0.455,
-      "outcomes": [
-        {
-          "id": "7838436-0",
-          "title": "Bills",
-          "price": 0.455
-        },
-        {
-          "id": "7838436-1",
-          "title": "Broncos",
-          "price": 0.545
-        }
-      ],
-      "volume": 82471.291198,
-      "liquidity": 507286.80644222,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 186921.474626,
+      "liquidity": 308914.76285511,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
     },
     {
       "id": "7905912",
       "question": "Will the price of Bitcoin be above $50,000 on December 25?",
       "category": "General",
       "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.4825,
+      "yesPrice": 0.0395,
       "outcomes": [
         {
           "id": "7905912-0",
           "title": "Yes",
-          "price": 0.4825
+          "price": 0.0395
         },
         {
           "id": "7905912-1",
           "title": "No",
-          "price": 0.5175
+          "price": 0.9605
         }
       ],
-      "volume": 104718.650406,
-      "liquidity": 32503.23964,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 177024.534684,
+      "liquidity": 34750.7007,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
+    },
+    {
+      "id": "562016",
+      "question": "Will John McEntee win the 2028 Republican presidential nomination?",
+      "category": "General",
+      "endDate": "2028-11-07T00:00:00Z",
+      "yesPrice": 0.0935,
+      "outcomes": [
+        {
+          "id": "562016-0",
+          "title": "Yes",
+          "price": 0.0935
+        },
+        {
+          "id": "562016-1",
+          "title": "No",
+          "price": 0.9065
+        }
+      ],
+      "volume": 3003270.697969,
+      "liquidity": 591388.034526205,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
+    },
+    {
+      "id": "7838172",
+      "question": "Spread: Bears (-2.5)",
+      "category": "General",
+      "endDate": "2026-12-25T18:00:00Z",
+      "yesPrice": 0.575,
+      "outcomes": [
+        {
+          "id": "7838172-0",
+          "title": "Bears",
+          "price": 0.575
+        },
+        {
+          "id": "7838172-1",
+          "title": "Packers",
+          "price": 0.425
+        }
+      ],
+      "volume": 114986.483797,
+      "liquidity": 765501.91199439,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
     },
     {
       "id": "7739447",
@@ -546,97 +238,493 @@
           "price": 0.375
         }
       ],
-      "volume": 83342.841633,
-      "liquidity": 599017.17456928,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 138861.212843,
+      "liquidity": 1321214.47694151,
+      "lastUpdated": "2026-12-25T15:47:20.056Z"
+    },
+    {
+      "id": "7978300",
+      "question": "Spurs vs. Knicks: O/U 212.5",
+      "category": "General",
+      "endDate": "2026-12-25T17:00:00Z",
+      "yesPrice": 0.495,
+      "outcomes": [
+        {
+          "id": "7978300-0",
+          "title": "Over",
+          "price": 0.495
+        },
+        {
+          "id": "7978300-1",
+          "title": "Under",
+          "price": 0.505
+        }
+      ],
+      "volume": 105683.179034,
+      "liquidity": 189276.60553364,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "1028586",
+      "question": "Variational FDV above $500M one day after launch?",
+      "category": "General",
+      "endDate": "2028-01-01T05:00:00Z",
+      "yesPrice": 0.855,
+      "outcomes": [
+        {
+          "id": "1028586-0",
+          "title": "Yes",
+          "price": 0.855
+        },
+        {
+          "id": "1028586-1",
+          "title": "No",
+          "price": 0.145
+        }
+      ],
+      "volume": 1360020.439047,
+      "liquidity": 49573.2041661,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7838336",
+      "question": "Packers vs. Bears: O/U 48.5",
+      "category": "General",
+      "endDate": "2026-12-25T18:00:00Z",
+      "yesPrice": 0.455,
+      "outcomes": [
+        {
+          "id": "7838336-0",
+          "title": "Over",
+          "price": 0.455
+        },
+        {
+          "id": "7838336-1",
+          "title": "Under",
+          "price": 0.545
+        }
+      ],
+      "volume": 111324.075955,
+      "liquidity": 823689.45756478,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7580708",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "category": "General",
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.355,
+      "outcomes": [
+        {
+          "id": "7580708-0",
+          "title": "Yes",
+          "price": 0.355
+        },
+        {
+          "id": "7580708-1",
+          "title": "No",
+          "price": 0.645
+        }
+      ],
+      "volume": 775417.691793,
+      "liquidity": 88287.3146,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7838174",
+      "question": "Spread: Bears (-4.5)",
+      "category": "General",
+      "endDate": "2026-12-25T18:00:00Z",
+      "yesPrice": 0.435,
+      "outcomes": [
+        {
+          "id": "7838174-0",
+          "title": "Bears",
+          "price": 0.435
+        },
+        {
+          "id": "7838174-1",
+          "title": "Packers",
+          "price": 0.565
+        }
+      ],
+      "volume": 101043.499696,
+      "liquidity": 892352.588921,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "1107878",
+      "question": "Will the U.S. invade Cuba in 2026?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.048,
+      "outcomes": [
+        {
+          "id": "1107878-0",
+          "title": "Yes",
+          "price": 0.048
+        },
+        {
+          "id": "1107878-1",
+          "title": "No",
+          "price": 0.952
+        }
+      ],
+      "volume": 4981468.489064,
+      "liquidity": 103784.625321028,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "8028177",
+      "question": "Spurs vs. Knicks: O/U 213.5",
+      "category": "General",
+      "endDate": "2026-12-25T17:00:00Z",
+      "yesPrice": 0.475,
+      "outcomes": [
+        {
+          "id": "8028177-0",
+          "title": "Over",
+          "price": 0.475
+        },
+        {
+          "id": "8028177-1",
+          "title": "Under",
+          "price": 0.525
+        }
+      ],
+      "volume": 95050.405655,
+      "liquidity": 69053.9958,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7829911",
+      "question": "Will Elon Musk post 380-399 tweets from December 18 to December 25, 2026?",
+      "category": "General",
+      "endDate": "2026-12-25T17:00:00Z",
+      "yesPrice": 0.63,
+      "outcomes": [
+        {
+          "id": "7829911-0",
+          "title": "Yes",
+          "price": 0.63
+        },
+        {
+          "id": "7829911-1",
+          "title": "No",
+          "price": 0.37
+        }
+      ],
+      "volume": 160268.019981,
+      "liquidity": 3658.02632332,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "679018",
+      "question": "Will Marine Le Pen win the 2027 French presidential election?",
+      "category": "General",
+      "endDate": "2027-04-19T03:59:00Z",
+      "yesPrice": 0.4985,
+      "outcomes": [
+        {
+          "id": "679018-0",
+          "title": "Yes",
+          "price": 0.4985
+        },
+        {
+          "id": "679018-1",
+          "title": "No",
+          "price": 0.5015
+        }
+      ],
+      "volume": 8655712.582246,
+      "liquidity": 738424.35117219,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
       "id": "7561665",
       "question": "Will Bitcoin reach $57,500 in December?",
       "category": "General",
       "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.078,
+      "yesPrice": 0.064,
       "outcomes": [
         {
           "id": "7561665-0",
           "title": "Yes",
-          "price": 0.078
+          "price": 0.064
         },
         {
           "id": "7561665-1",
           "title": "No",
-          "price": 0.922
+          "price": 0.936
         }
       ],
-      "volume": 567166.627539,
-      "liquidity": 87617.078362022,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 612311.191781,
+      "liquidity": 57326.21004,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "562016",
-      "question": "Will John McEntee win the 2028 Republican presidential nomination?",
+      "id": "7957363",
+      "question": "Will Bitcoin reach $52,000 December 21-27?",
       "category": "General",
-      "endDate": "2028-11-07T00:00:00Z",
-      "yesPrice": 0.0865,
+      "endDate": "2026-12-28T05:00:00Z",
+      "yesPrice": 0.1835,
       "outcomes": [
         {
-          "id": "562016-0",
+          "id": "7957363-0",
           "title": "Yes",
-          "price": 0.0865
+          "price": 0.1835
         },
         {
-          "id": "562016-1",
+          "id": "7957363-1",
           "title": "No",
-          "price": 0.9135
+          "price": 0.8165
         }
       ],
-      "volume": 2937340.299306,
-      "liquidity": 502258.383174165,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 230251.916716,
+      "liquidity": 41745.13482,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "7492518",
-      "question": "Will Anthropic (ANT) 2027 revenue be above $100B?",
+      "id": "3215013",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "category": "General",
-      "endDate": "2028-02-25T23:00:00Z",
-      "yesPrice": 0.905,
+      "endDate": "2027-01-28T04:59:00Z",
+      "yesPrice": 0.885,
       "outcomes": [
         {
-          "id": "7492518-0",
+          "id": "3215013-0",
           "title": "Yes",
-          "price": 0.905
+          "price": 0.885
         },
         {
-          "id": "7492518-1",
+          "id": "3215013-1",
           "title": "No",
-          "price": 0.095
+          "price": 0.115
         }
       ],
-      "volume": 263887.689681,
-      "liquidity": 70518.92453209,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 6992881.412445,
+      "liquidity": 1348681.77215197,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "7980457",
-      "question": "Seoul Knights vs. Seoul Thunders",
+      "id": "7829912",
+      "question": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
       "category": "General",
-      "endDate": "2027-01-01T07:30:00Z",
-      "yesPrice": 0.585,
+      "endDate": "2026-12-25T17:00:00Z",
+      "yesPrice": 0.3645,
       "outcomes": [
         {
-          "id": "7980457-0",
-          "title": "Seoul Knights",
-          "price": 0.585
+          "id": "7829912-0",
+          "title": "Yes",
+          "price": 0.3645
         },
         {
-          "id": "7980457-1",
-          "title": "Seoul Thunders",
-          "price": 0.415
+          "id": "7829912-1",
+          "title": "No",
+          "price": 0.6355
         }
       ],
-      "volume": 65252.31241,
-      "liquidity": 32888.1011,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 189471.944682,
+      "liquidity": 3814.79636,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7838436",
+      "question": "Spread: Bills (-3.5)",
+      "category": "General",
+      "endDate": "2026-12-25T21:30:00Z",
+      "yesPrice": 0.455,
+      "outcomes": [
+        {
+          "id": "7838436-0",
+          "title": "Bills",
+          "price": 0.455
+        },
+        {
+          "id": "7838436-1",
+          "title": "Broncos",
+          "price": 0.545
+        }
+      ],
+      "volume": 114413.485546,
+      "liquidity": 1081784.11849007,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7739344",
+      "question": "Thunder vs. Timberwolves",
+      "category": "General",
+      "endDate": "2026-12-26T01:00:00Z",
+      "yesPrice": 0.365,
+      "outcomes": [
+        {
+          "id": "7739344-0",
+          "title": "Thunder",
+          "price": 0.365
+        },
+        {
+          "id": "7739344-1",
+          "title": "Timberwolves",
+          "price": 0.635
+        }
+      ],
+      "volume": 109119.570576,
+      "liquidity": 237426.97866603,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7987396",
+      "question": "Will Trump veto the chip export bill?",
+      "category": "General",
+      "endDate": "2027-04-01T03:59:00Z",
+      "yesPrice": 0.085,
+      "outcomes": [
+        {
+          "id": "7987396-0",
+          "title": "Yes",
+          "price": 0.085
+        },
+        {
+          "id": "7987396-1",
+          "title": "No",
+          "price": 0.915
+        }
+      ],
+      "volume": 116696.13969,
+      "liquidity": 15118.08093182,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7704664",
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "category": "General",
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.131,
+      "outcomes": [
+        {
+          "id": "7704664-0",
+          "title": "Yes",
+          "price": 0.131
+        },
+        {
+          "id": "7704664-1",
+          "title": "No",
+          "price": 0.869
+        }
+      ],
+      "volume": 633310.677155,
+      "liquidity": 71774.22525885,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7278029",
+      "question": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
+      "category": "General",
+      "endDate": "2027-04-01T03:59:00Z",
+      "yesPrice": 0.685,
+      "outcomes": [
+        {
+          "id": "7278029-0",
+          "title": "Yes",
+          "price": 0.685
+        },
+        {
+          "id": "7278029-1",
+          "title": "No",
+          "price": 0.315
+        }
+      ],
+      "volume": 305973.126329,
+      "liquidity": 21623.7241,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7739339",
+      "question": "Heat vs. Celtics",
+      "category": "General",
+      "endDate": "2026-12-25T19:30:00Z",
+      "yesPrice": 0.325,
+      "outcomes": [
+        {
+          "id": "7739339-0",
+          "title": "Heat",
+          "price": 0.325
+        },
+        {
+          "id": "7739339-1",
+          "title": "Celtics",
+          "price": 0.675
+        }
+      ],
+      "volume": 81159.197835,
+      "liquidity": 493086.5794364,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7488575",
+      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.875,
+      "outcomes": [
+        {
+          "id": "7488575-0",
+          "title": "Yes",
+          "price": 0.875
+        },
+        {
+          "id": "7488575-1",
+          "title": "No",
+          "price": 0.125
+        }
+      ],
+      "volume": 582599.475442,
+      "liquidity": 51737.03498342,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7739350",
+      "question": "Nuggets vs. Warriors",
+      "category": "General",
+      "endDate": "2026-12-26T03:30:00Z",
+      "yesPrice": 0.635,
+      "outcomes": [
+        {
+          "id": "7739350-0",
+          "title": "Nuggets",
+          "price": 0.635
+        },
+        {
+          "id": "7739350-1",
+          "title": "Warriors",
+          "price": 0.365
+        }
+      ],
+      "volume": 97940.12636,
+      "liquidity": 128135.84062836,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7559111",
+      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+      "category": "General",
+      "endDate": "2027-07-01T03:59:00Z",
+      "yesPrice": 0.18,
+      "outcomes": [
+        {
+          "id": "7559111-0",
+          "title": "Yes",
+          "price": 0.18
+        },
+        {
+          "id": "7559111-1",
+          "title": "No",
+          "price": 0.82
+        }
+      ],
+      "volume": 1134953.393362,
+      "liquidity": 55779.35672525,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
       "id": "8028917",
@@ -657,30 +745,30 @@
         }
       ],
       "volume": 65106,
-      "liquidity": 60.1391,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "liquidity": 264.6392,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "1107878",
-      "question": "Will the U.S. invade Cuba in 2026?",
+      "id": "7690944",
+      "question": "Will NVIDIA announce bankruptcy by December 31, 2028?",
       "category": "General",
-      "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.0355,
+      "endDate": "2029-01-01T04:59:00Z",
+      "yesPrice": 0.085,
       "outcomes": [
         {
-          "id": "1107878-0",
+          "id": "7690944-0",
           "title": "Yes",
-          "price": 0.0355
+          "price": 0.085
         },
         {
-          "id": "1107878-1",
+          "id": "7690944-1",
           "title": "No",
-          "price": 0.9645
+          "price": 0.915
         }
       ],
-      "volume": 4938926.55923,
-      "liquidity": 210641.877715031,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 163191.060697,
+      "liquidity": 37867.95343303,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
       "id": "7969786",
@@ -701,162 +789,206 @@
         }
       ],
       "volume": 63000,
-      "liquidity": 1245.2709,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "liquidity": 1527.112,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "7829912",
-      "question": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
+      "id": "8013587",
+      "question": "Bitcoin Up or Down on December 25?",
       "category": "General",
       "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.3645,
+      "yesPrice": 0.095,
       "outcomes": [
         {
-          "id": "7829912-0",
-          "title": "Yes",
-          "price": 0.3645
+          "id": "8013587-0",
+          "title": "Up",
+          "price": 0.095
         },
         {
-          "id": "7829912-1",
-          "title": "No",
-          "price": 0.6355
+          "id": "8013587-1",
+          "title": "Down",
+          "price": 0.905
         }
       ],
-      "volume": 162114.712832,
-      "liquidity": 14511.6523,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
+      "volume": 61397.588334,
+      "liquidity": 27180.1041,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "7905914",
-      "question": "Will the price of Bitcoin be above $52,000 on December 25?",
+      "id": "7978312",
+      "question": "Spread: Spurs (-5.5)",
       "category": "General",
       "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.059,
+      "yesPrice": 0.465,
       "outcomes": [
         {
-          "id": "7905914-0",
-          "title": "Yes",
-          "price": 0.059
+          "id": "7978312-0",
+          "title": "Spurs",
+          "price": 0.465
         },
         {
-          "id": "7905914-1",
-          "title": "No",
-          "price": 0.941
+          "id": "7978312-1",
+          "title": "Knicks",
+          "price": 0.535
         }
       ],
-      "volume": 81800.610847,
-      "liquidity": 40273.75485,
-      "lastUpdated": "2026-12-25T08:09:26.870Z"
-    },
-    {
-      "id": "7612069",
-      "question": "Will Bitcoin dip to $42,500 in December?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.083,
-      "outcomes": [
-        {
-          "id": "7612069-0",
-          "title": "Yes",
-          "price": 0.083
-        },
-        {
-          "id": "7612069-1",
-          "title": "No",
-          "price": 0.917
-        }
-      ],
-      "volume": 938563.443567,
-      "liquidity": 64859.901301065,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "7978990",
-      "question": "Will the highest temperature in Karachi be 25°C on December 24?",
-      "category": "General",
-      "endDate": "2026-12-24T12:00:00Z",
-      "yesPrice": 0.9565,
-      "outcomes": [
-        {
-          "id": "7978990-0",
-          "title": "Yes",
-          "price": 0.9565
-        },
-        {
-          "id": "7978990-1",
-          "title": "No",
-          "price": 0.0435
-        }
-      ],
-      "volume": 62146.565397,
-      "liquidity": 927.20659836,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "7704663",
-      "question": "Will Bitcoin reach $60,000 by December 31, 2026?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.0355,
-      "outcomes": [
-        {
-          "id": "7704663-0",
-          "title": "Yes",
-          "price": 0.0355
-        },
-        {
-          "id": "7704663-1",
-          "title": "No",
-          "price": 0.9645
-        }
-      ],
-      "volume": 541423.600924,
-      "liquidity": 111403.26379124,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "7826626",
-      "question": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
-      "category": "General",
-      "endDate": "2027-04-01T03:59:00Z",
-      "yesPrice": 0.2,
-      "outcomes": [
-        {
-          "id": "7826626-0",
-          "title": "Yes",
-          "price": 0.2
-        },
-        {
-          "id": "7826626-1",
-          "title": "No",
-          "price": 0.8
-        }
-      ],
-      "volume": 92825.313817,
-      "liquidity": 89379.48885664,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 59330.197305,
+      "liquidity": 230517.93378767,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
       "id": "2431414",
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
       "category": "General",
       "endDate": "2027-01-01T04:59:00Z",
-      "yesPrice": 0.9315,
+      "yesPrice": 0.9375,
       "outcomes": [
         {
           "id": "2431414-0",
           "title": "Yes",
-          "price": 0.9315
+          "price": 0.9375
         },
         {
           "id": "2431414-1",
           "title": "No",
-          "price": 0.0685
+          "price": 0.0625
         }
       ],
-      "volume": 1358214.42845,
-      "liquidity": 44804.250335333,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 1378175.518967,
+      "liquidity": 49289.40237627,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "679022",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
+      "category": "General",
+      "endDate": "2027-04-19T03:59:00Z",
+      "yesPrice": 0.2985,
+      "outcomes": [
+        {
+          "id": "679022-0",
+          "title": "Yes",
+          "price": 0.2985
+        },
+        {
+          "id": "679022-1",
+          "title": "No",
+          "price": 0.7015
+        }
+      ],
+      "volume": 12929788.664042,
+      "liquidity": 714904.294883296,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7739440",
+      "question": "Packers vs. Bears",
+      "category": "General",
+      "endDate": "2026-12-25T18:00:00Z",
+      "yesPrice": 0.375,
+      "outcomes": [
+        {
+          "id": "7739440-0",
+          "title": "Packers",
+          "price": 0.375
+        },
+        {
+          "id": "7739440-1",
+          "title": "Bears",
+          "price": 0.625
+        }
+      ],
+      "volume": 67706.973982,
+      "liquidity": 2256047.05718079,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "559706",
+      "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
+      "category": "General",
+      "endDate": "2028-11-07T00:00:00Z",
+      "yesPrice": 0.0555,
+      "outcomes": [
+        {
+          "id": "559706-0",
+          "title": "Yes",
+          "price": 0.0555
+        },
+        {
+          "id": "559706-1",
+          "title": "No",
+          "price": 0.9445
+        }
+      ],
+      "volume": 3517543.642446,
+      "liquidity": 188922.36818701,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7561663",
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "category": "General",
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.135,
+      "outcomes": [
+        {
+          "id": "7561663-0",
+          "title": "Yes",
+          "price": 0.135
+        },
+        {
+          "id": "7561663-1",
+          "title": "No",
+          "price": 0.865
+        }
+      ],
+      "volume": 636406.86557,
+      "liquidity": 71354.47097624,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "8024604",
+      "question": "Will Bitcoin dip to $47,500 in December?",
+      "category": "General",
+      "endDate": "2027-01-01T05:00:00Z",
+      "yesPrice": 0.635,
+      "outcomes": [
+        {
+          "id": "8024604-0",
+          "title": "Yes",
+          "price": 0.635
+        },
+        {
+          "id": "8024604-1",
+          "title": "No",
+          "price": 0.365
+        }
+      ],
+      "volume": 53524.44623,
+      "liquidity": 71565.598,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7838335",
+      "question": "Packers vs. Bears: O/U 46.5",
+      "category": "General",
+      "endDate": "2026-12-25T18:00:00Z",
+      "yesPrice": 0.535,
+      "outcomes": [
+        {
+          "id": "7838335-0",
+          "title": "Over",
+          "price": 0.535
+        },
+        {
+          "id": "7838335-1",
+          "title": "Under",
+          "price": 0.465
+        }
+      ],
+      "volume": 53457.46439,
+      "liquidity": 606638.85403333,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
       "id": "7669610",
@@ -876,9 +1008,75 @@
           "price": 0.175
         }
       ],
-      "volume": 294339.017068,
-      "liquidity": 165927.56146104,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 297723.118899,
+      "liquidity": 79257.2448005,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "1090496",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "category": "General",
+      "endDate": "2027-01-01T04:59:00Z",
+      "yesPrice": 0.042,
+      "outcomes": [
+        {
+          "id": "1090496-0",
+          "title": "Yes",
+          "price": 0.042
+        },
+        {
+          "id": "1090496-1",
+          "title": "No",
+          "price": 0.958
+        }
+      ],
+      "volume": 4634387.241806,
+      "liquidity": 79286.739877008,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "679028",
+      "question": "Will François Hollande win the 2027 French presidential election?",
+      "category": "General",
+      "endDate": "2027-04-19T03:59:00Z",
+      "yesPrice": 0.0425,
+      "outcomes": [
+        {
+          "id": "679028-0",
+          "title": "Yes",
+          "price": 0.0425
+        },
+        {
+          "id": "679028-1",
+          "title": "No",
+          "price": 0.9575
+        }
+      ],
+      "volume": 5824042.243935,
+      "liquidity": 618755.640451102,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7687065",
+      "question": "Israel x Iran ceasefire continues through December 28?",
+      "category": "General",
+      "endDate": "2026-12-29T04:59:00Z",
+      "yesPrice": 0.9585,
+      "outcomes": [
+        {
+          "id": "7687065-0",
+          "title": "Yes",
+          "price": 0.9585
+        },
+        {
+          "id": "7687065-1",
+          "title": "No",
+          "price": 0.0415
+        }
+      ],
+      "volume": 241613.326712,
+      "liquidity": 69158.157434,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
       "id": "7277918",
@@ -898,252 +1096,120 @@
           "price": 0.805
         }
       ],
-      "volume": 283589.479901,
-      "liquidity": 43689.90899772,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 283613.729901,
+      "liquidity": 46319.95109772,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "7978284",
-      "question": "Spurs vs. Knicks: O/U 214.5",
+      "id": "7979450",
+      "question": "Spread: Timberwolves (-5.5)",
       "category": "General",
-      "endDate": "2026-12-25T17:00:00Z",
-      "yesPrice": 0.465,
+      "endDate": "2026-12-26T01:00:00Z",
+      "yesPrice": 0.455,
       "outcomes": [
         {
-          "id": "7978284-0",
-          "title": "Over",
-          "price": 0.465
+          "id": "7979450-0",
+          "title": "Timberwolves",
+          "price": 0.455
         },
         {
-          "id": "7978284-1",
-          "title": "Under",
-          "price": 0.535
+          "id": "7979450-1",
+          "title": "Thunder",
+          "price": 0.545
         }
       ],
-      "volume": 49453.151399,
-      "liquidity": 72575.75955616,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 47606.794924,
+      "liquidity": 121250.4687991,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "7957359",
-      "question": "Will Bitcoin reach $54,000 December 21-27?",
-      "category": "General",
-      "endDate": "2026-12-28T05:00:00Z",
-      "yesPrice": 0.112,
-      "outcomes": [
-        {
-          "id": "7957359-0",
-          "title": "Yes",
-          "price": 0.112
-        },
-        {
-          "id": "7957359-1",
-          "title": "No",
-          "price": 0.888
-        }
-      ],
-      "volume": 133028.471579,
-      "liquidity": 43861.01205,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "561289",
-      "question": "Will John McEntee win the 2028 US Presidential Election?",
-      "category": "General",
-      "endDate": "2028-11-08T04:59:00Z",
-      "yesPrice": 0.04,
-      "outcomes": [
-        {
-          "id": "561289-0",
-          "title": "Yes",
-          "price": 0.04
-        },
-        {
-          "id": "561289-1",
-          "title": "No",
-          "price": 0.96
-        }
-      ],
-      "volume": 994089.31354,
-      "liquidity": 543454.446231072,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "2757901",
-      "question": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
-      "category": "General",
-      "endDate": "2028-07-01T03:59:00Z",
-      "yesPrice": 0.966,
-      "outcomes": [
-        {
-          "id": "2757901-0",
-          "title": "Yes",
-          "price": 0.966
-        },
-        {
-          "id": "2757901-1",
-          "title": "No",
-          "price": 0.034
-        }
-      ],
-      "volume": 1229254.640405,
-      "liquidity": 50093.307169835,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "8013825",
-      "question": "Will Bitcoin dip to $45,000 in December?",
+      "id": "7494909",
+      "question": "Will Ethereum dip to $1,200 in December?",
       "category": "General",
       "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.215,
+      "yesPrice": 0.0355,
       "outcomes": [
         {
-          "id": "8013825-0",
+          "id": "7494909-0",
           "title": "Yes",
-          "price": 0.215
+          "price": 0.0355
         },
         {
-          "id": "8013825-1",
+          "id": "7494909-1",
           "title": "No",
-          "price": 0.785
+          "price": 0.9645
         }
       ],
-      "volume": 53613.334947,
-      "liquidity": 69771.5513,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "7278029",
-      "question": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-      "category": "General",
-      "endDate": "2027-04-01T03:59:00Z",
-      "yesPrice": 0.645,
-      "outcomes": [
-        {
-          "id": "7278029-0",
-          "title": "Yes",
-          "price": 0.645
-        },
-        {
-          "id": "7278029-1",
-          "title": "No",
-          "price": 0.355
-        }
-      ],
-      "volume": 277152.640947,
-      "liquidity": 26396.9919844,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "679022",
-      "question": "Will David Lisnard win the 2027 French presidential election?",
-      "category": "General",
-      "endDate": "2027-04-19T03:59:00Z",
-      "yesPrice": 0.3065,
-      "outcomes": [
-        {
-          "id": "679022-0",
-          "title": "Yes",
-          "price": 0.3065
-        },
-        {
-          "id": "679022-1",
-          "title": "No",
-          "price": 0.6935
-        }
-      ],
-      "volume": 12906616.141673,
-      "liquidity": 737410.337785853,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "7957410",
-      "question": "Will Ethereum dip to $1,400 December 21-27?",
-      "category": "General",
-      "endDate": "2026-12-28T05:00:00Z",
-      "yesPrice": 0.042,
-      "outcomes": [
-        {
-          "id": "7957410-0",
-          "title": "Yes",
-          "price": 0.042
-        },
-        {
-          "id": "7957410-1",
-          "title": "No",
-          "price": 0.958
-        }
-      ],
-      "volume": 95108.657417,
-      "liquidity": 29275.24542,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
-    },
-    {
-      "id": "7494893",
-      "question": "Will Bitcoin dip to $40,000 in December?",
-      "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.0385,
-      "outcomes": [
-        {
-          "id": "7494893-0",
-          "title": "Yes",
-          "price": 0.0385
-        },
-        {
-          "id": "7494893-1",
-          "title": "No",
-          "price": 0.9615
-        }
-      ],
-      "volume": 1239179.376712,
-      "liquidity": 99381.25736,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 324990.98788,
+      "liquidity": 40008.11255,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
       "id": "5203112",
       "question": "Will Russia invade another country by December 31, 2027?",
       "category": "General",
       "endDate": "2028-01-01T04:59:00Z",
-      "yesPrice": 0.165,
+      "yesPrice": 0.175,
       "outcomes": [
         {
           "id": "5203112-0",
           "title": "Yes",
-          "price": 0.165
+          "price": 0.175
         },
         {
           "id": "5203112-1",
           "title": "No",
-          "price": 0.835
+          "price": 0.825
         }
       ],
-      "volume": 313658.858841,
-      "liquidity": 105355.7676352,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 316662.465311,
+      "liquidity": 100813.0576651,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     },
     {
-      "id": "8024604",
-      "question": "Will Bitcoin dip to $47,500 in December?",
+      "id": "7838175",
+      "question": "Spread: Bears (-5.5)",
       "category": "General",
-      "endDate": "2027-01-01T05:00:00Z",
-      "yesPrice": 0.525,
+      "endDate": "2026-12-25T18:00:00Z",
+      "yesPrice": 0.415,
       "outcomes": [
         {
-          "id": "8024604-0",
-          "title": "Yes",
-          "price": 0.525
+          "id": "7838175-0",
+          "title": "Bears",
+          "price": 0.415
         },
         {
-          "id": "8024604-1",
-          "title": "No",
-          "price": 0.475
+          "id": "7838175-1",
+          "title": "Packers",
+          "price": 0.585
         }
       ],
-      "volume": 40294.56421,
-      "liquidity": 68006.5965,
-      "lastUpdated": "2026-12-25T08:09:26.871Z"
+      "volume": 42805.873352,
+      "liquidity": 235451.6364,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
+    },
+    {
+      "id": "7957359",
+      "question": "Will Bitcoin reach $54,000 December 21-27?",
+      "category": "General",
+      "endDate": "2026-12-28T05:00:00Z",
+      "yesPrice": 0.0475,
+      "outcomes": [
+        {
+          "id": "7957359-0",
+          "title": "Yes",
+          "price": 0.0475
+        },
+        {
+          "id": "7957359-1",
+          "title": "No",
+          "price": 0.9525
+        }
+      ],
+      "volume": 144600.491085,
+      "liquidity": 52044.27407,
+      "lastUpdated": "2026-12-25T15:47:20.057Z"
     }
   ],
-  "lastUpdated": "2026-12-25T08:09:29.611Z"
+  "lastUpdated": "2026-12-25T15:47:24.382Z"
 }
